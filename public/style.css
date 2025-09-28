@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: burlywood;
+  padding: 20px;
+}
+
+.box {
+  background-color: rgb(87, 138, 183);
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.box h1 {
+  font-size: 1.8rem;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.box input {
+  width: 100%;
+  max-width: 280px;
+  height: 35px;
+  padding: 0 10px;
+  border: none;
+  border-radius: 7px;
+  background-color: #e0ffff;
+  font-size: 1rem;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.box input:focus {
+  outline: none;
+  box-shadow: 0 0 5px #00bcd4;
+}
+
+button {
+  width: 100%;
+  max-width: 280px;
+  height: 35px;
+  border: none;
+  border-radius: 7px;
+  background-color: #ff4d4d;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+
+button:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 480px) {
+  .box {
+    padding: 20px;
+    width: 100%;
+  }
+
+  .box input,
+  button {
+    max-width: 100%;
+  }
+}
